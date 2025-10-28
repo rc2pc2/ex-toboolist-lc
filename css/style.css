@@ -1,0 +1,122 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #dfdfdf;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    margin-bottom: 36px;
+    padding: 10px 20px;
+}
+
+main{
+    margin: 0 15%;
+}
+
+h2,ul{
+    margin-bottom: 18px;
+}
+
+ul{
+    list-style-type: none;
+}
+
+li, .taskbar{
+    margin-bottom: 8px;
+}
+
+.bg-white{
+    background-color: white;
+}
+
+.padding-x-15{
+    padding: 0 36px;
+}
+
+.taskbar{
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.todo-list{
+    padding-top: 36px;
+    padding-bottom: 36px;
+    margin-bottom: 72px;
+}
+
+.section-todo-list{
+    padding-left: 36px;
+}
+
+.button{
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: none;
+}
+
+.button-primary{
+    background-color: #48acee;
+    color: white;
+}
+
+.button-light{
+    border: 1px solid gray;
+    color: grey;
+}
+
+.tag, .task{
+    font-size: 12px;
+}
+
+.tag{
+    padding: 6px 12px;
+    border-radius: 16px;
+    background-color: grey;
+    color: white;
+    margin-left: 4px;
+}
+
+.tag-editorial{ background-color: #47ace2;}
+.tag-q1-goals{ background-color: #9873de;}
+.tag-recruiting{ background-color: #72c0ae;}
+.tag-mobile{ background-color: #f29f31;}
+.tag-website{ background-color: #d462a1;}
+.tag-sales{ background-color: #aec72e;}
+
+.task{
+    border-radius: 50%;
+    border: 1px solid;
+    display: inline-block;
+    height: 19px;
+    width: 19px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.task-done{
+    color: green;
+    border-color: green;
+}
+.task-undone{
+    color: red;
+    border-color: red;
+}
+
+
+#main-logo{
+    height: 80px;
+    vertical-align: middle;
+}
+
+#main-title{
+    display: inline;
+    font-size: 46px;
+    vertical-align: middle;
+    font-weight: 900;
+}
